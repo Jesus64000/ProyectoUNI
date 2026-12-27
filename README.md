@@ -38,10 +38,10 @@
 La solución (`SistemaInventario.sln`) separa responsabilidades en cuatro proyectos independientes para facilitar el mantenimiento y el aprendizaje de arquitectura clásica en .NET:
 
 ```mermaid
-flowchart LR
+graph LR
     UI["CapaPresentacion (WinForms)"] --> BLL["CapaNegocio"]
     BLL --> DAL["CapaDatos (SqlClient)"]
-    DAL --> DB[("SQL Server<br/>BD_sistema_inventario")]
+    DAL --> DB[("SQL Server - BD_sistema_inventario")]
     ENT["CapaEntidad (Modelos)"] -.-> UI
     ENT -.-> BLL
     ENT -.-> DAL
